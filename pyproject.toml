@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "gaddonsplitter"
+version = "1.0.0"
+description = "Free tool to split large Garry's Mod (GMod) addons into smaller parts for Steam Workshop upload"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.7"
+authors = [
+    {name = "OctoPass"}
+]
+keywords = [
+    "garrys-mod",
+    "gmod",
+    "addon-splitter",
+    "steam-workshop",
+    "garry-mod-addon",
+    "gmod-tools",
+    "addon-manager",
+    "file-splitter",
+    "gmod-workshop",
+    "source-engine"
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Games/Entertainment",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "customtkinter",
+]
+
+[project.urls]
+Homepage = "https://octopassik.github.io/GAddonSplitter/"
+Repository = "https://github.com/OctoPassik/GAddonSplitter"
+"Bug Tracker" = "https://github.com/OctoPassik/GAddonSplitter/issues"
+Download = "https://github.com/OctoPassik/GAddonSplitter/releases"
+
+[project.scripts]
+gaddonsplitter = "main:main"
+
+[project.gui-scripts]
+gaddonsplitter-gui = "main:main"
